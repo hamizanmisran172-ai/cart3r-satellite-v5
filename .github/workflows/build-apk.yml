@@ -27,4 +27,3 @@ jobs:
         with:
           name: CART3R-SATELLITE-CONNECT-V5-debug
           path: app/build/outputs/apk/debug/app-debug.apk
-          
