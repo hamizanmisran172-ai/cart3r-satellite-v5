@@ -14,10 +14,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Install Android 35 SDK
-        run: |
-          yes | sdkmanager --licenses > /dev/null 2>&1 || true
-          sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - name: Build debug APK
         run: |
           if [ -f "./gradlew" ]; then
